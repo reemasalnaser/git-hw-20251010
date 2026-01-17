@@ -1,2 +1,3 @@
-# git-hw-20251010
+# Git Homework
 
+This repository was created for my Git assignment
